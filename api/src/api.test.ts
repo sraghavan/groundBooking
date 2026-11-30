@@ -235,9 +235,9 @@ test('promoters, event pricing and payment accounts', async () => {
 
   // Standard slots: a new ground without slots gets them; "apply" aligns every ground
   const std = await call('GET', '/grounds/standard-slots', undefined, 200);
-  assert.deepEqual(std.map((x: any) => x.name), ['Morning', 'Late morning', 'Second', 'Day-night', 'Evening', 'Night']);
+  assert.deepEqual(std.map((x: any) => x.name), ['Morning', 'Afternoon', 'Day Night', 'Night']);
   const plain = await call('POST', '/grounds', { name: 'Standard Park', cityName: 'Chennai' }, 201);
-  assert.deepEqual(plain.slots.map((x: any) => `${x.startTime}-${x.endTime}`), ['08:00-12:00', '10:00-14:00', '12:00-16:00', '16:00-20:00', '18:00-22:00', '20:00-24:00']);
+  assert.deepEqual(plain.slots.map((x: any) => `${x.startTime}-${x.endTime}`), ['08:00-12:00', '12:00-16:00', '16:00-20:00', '20:00-24:00']);
   const applied = await call('POST', '/grounds/standard-slots/apply', {}, 200);
   assert.ok(applied.added > 0 && applied.updated > 0);
   const pp = (await call('GET', `/grounds/${g.id}`, undefined, 200)).slots;

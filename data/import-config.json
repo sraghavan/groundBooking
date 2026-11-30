@@ -19,17 +19,17 @@
       "end": "14:00"
     },
     "second": {
-      "name": "Second",
+      "name": "Afternoon",
       "start": "12:00",
       "end": "16:00"
     },
     "afternoon": {
-      "name": "Afternoon",
+      "name": "Mid afternoon",
       "start": "14:00",
       "end": "18:00"
     },
     "daynight": {
-      "name": "Day-night",
+      "name": "Day Night",
       "start": "16:00",
       "end": "20:00"
     },

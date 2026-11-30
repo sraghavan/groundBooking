@@ -23,10 +23,8 @@ export const DEFAULT_EVENT_PRICES: Required<EventPrices> = { halfDay: null, full
 export type StandardSlot = { name: string; startTime: string; endTime: string };
 export const DEFAULT_STANDARD_SLOTS: StandardSlot[] = [
   { name: 'Morning', startTime: '08:00', endTime: '12:00' },
-  { name: 'Late morning', startTime: '10:00', endTime: '14:00' },
-  { name: 'Second', startTime: '12:00', endTime: '16:00' },
-  { name: 'Day-night', startTime: '16:00', endTime: '20:00' },
-  { name: 'Evening', startTime: '18:00', endTime: '22:00' },
+  { name: 'Afternoon', startTime: '12:00', endTime: '16:00' },
+  { name: 'Day Night', startTime: '16:00', endTime: '20:00' },
   { name: 'Night', startTime: '20:00', endTime: '24:00' },
 ];
 

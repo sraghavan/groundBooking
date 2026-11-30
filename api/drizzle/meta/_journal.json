@@ -43,6 +43,13 @@
       "when": 1794814379955,
       "tag": "0005_users_without_login",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796018644787,
+      "tag": "0006_four_standard_slots",
+      "breakpoints": true
     }
   ]
 }
